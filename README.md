@@ -1,3 +1,5 @@
+
+
 **pgAdmin4 in docker container - Version 4.11**
 -
 
@@ -18,7 +20,7 @@
 | UID                    | Integer    | NO                             |
 | GID                    | Integer    | NO                             |
 
-`*` -> if SERVER_MODE set false
+`*` -> if SERVER_MODE set true
 
 Example commands
 -
